@@ -1,0 +1,2 @@
+collision_avoidance
+-DCATKIN_DEVEL_PREFIX=/home/hamza/mini_projects/mini_project_2/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/hamza/mini_projects/mini_project_2/catkin_ws/install -G Unix Makefiles
